@@ -1,0 +1,26 @@
+name: fading_text_animation
+description: A Flutter app with fading text animation, day/night mode, color picker, and swipe navigation.
+publish_to: 'none' # This is so it's not published to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_colorpicker: ^1.0.3
+
+  
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
